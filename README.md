@@ -1,8 +1,3 @@
-Gemini ha dicho
-¡Excelente, Kevin! Viendo tus capturas, el sistema ya es completamente funcional: el archivo inventario.txt se genera correctamente y los datos se guardan con el formato esperado.
-
-Para que tu repositorio de GitHub se vea impecable y profesional, aquí tienes el contenido que puedes copiar y pegar en un archivo llamado README.md.
-
 Sistema de Gestión de Inventario Mejorado (Python)
 Este proyecto es un sistema de gestión de inventarios desarrollado en Python que permite administrar productos con persistencia de datos en archivos de texto local y un manejo robusto de excepciones para garantizar la integridad de la información.
 
