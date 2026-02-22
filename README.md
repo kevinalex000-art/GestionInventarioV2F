@@ -1,28 +1,44 @@
-# Sistema de Gestión de Inventarios (V2)
+Gemini ha dicho
+¡Excelente, Kevin! Viendo tus capturas, el sistema ya es completamente funcional: el archivo inventario.txt se genera correctamente y los datos se guardan con el formato esperado.
 
-## Descripción del Proyecto
-Este proyecto es una versión mejorada del sistema de gestión de inventarios desarrollado en Python. La actualización principal consiste en la integración de **almacenamiento persistente** utilizando archivos de texto (`inventario.txt`) y un robusto **manejo de excepciones** para garantizar que el programa no colapse ante errores del usuario o del sistema.
+Para que tu repositorio de GitHub se vea impecable y profesional, aquí tienes el contenido que puedes copiar y pegar en un archivo llamado README.md.
 
-## Nuevas Características Implementadas
+Sistema de Gestión de Inventario Mejorado (Python)
+Este proyecto es un sistema de gestión de inventarios desarrollado en Python que permite administrar productos con persistencia de datos en archivos de texto local y un manejo robusto de excepciones para garantizar la integridad de la información.
 
-1. **Persistencia de Datos (Archivos):**
-   - El sistema carga automáticamente los productos desde `inventario.txt` al iniciar.
-   - Si el archivo no existe, el sistema lo crea automáticamente, cumpliendo con los requisitos de la tarea.
-   - Cada operación de añadir, actualizar o eliminar sobrescribe el archivo para asegurar que los datos no se pierdan al cerrar el programa.
+🚀 Características
+Persistencia de Datos: Los productos se almacenan automáticamente en inventario.txt.
 
-2. **Manejo de Excepciones (Robustez):**
-   - **`FileNotFoundError` / `PermissionError`:** El sistema captura errores si el archivo no existe en lecturas forzadas o si el sistema operativo deniega los permisos de escritura.
-   - **`ValueError`:** Se implementó en los menús interactivos para capturar errores de tipo de dato (por ejemplo, si el usuario ingresa letras en los campos de cantidad o precio).
-   - **`Exception`:** Un bloque general captura errores inesperados durante la lectura del archivo para evitar que el programa se detenga abruptamente.
+Carga Automática: Al iniciar, el sistema reconstruye el inventario desde el archivo físico.
 
-3. **Interfaz de Consola Amigable:**
-   - Mensajes claros de confirmación (`>>> Éxito`) o de error (`>>> Error`) guían al usuario en cada paso.
+Manejo de Excepciones: Implementación de bloques try-except para gestionar:
 
-## Estructura del Código
-- `Producto`: Clase que modela los datos de cada ítem en el inventario.
-- `Inventario`: Clase que maneja la lógica de negocio (CRUD) y la lectura/escritura del archivo `.txt`.
-- `ejecutar_menu()`: Función principal que despliega la interfaz interactiva.
+FileNotFoundError: Crea el archivo automáticamente si no existe.
 
-## Cómo Ejecutarlo
-Para correr el programa, simplemente ejecuta el archivo principal desde la terminal:
-`python main.py`
+PermissionError: Gestiona errores de acceso al disco.
+
+ValueError: Filtra datos corruptos o entradas de usuario inválidas.
+
+Interfaz de Consola: Notificaciones en tiempo real sobre el éxito o fallo de cada operación.
+
+🛠️ Tecnologías Utilizadas
+Lenguaje: Python 3.14
+
+IDE: PyCharm
+
+Persistencia: Manejo de archivos planos (.txt)
+
+📋 Guía de Pruebas Realizadas
+Para asegurar la calidad del software, se ejecutaron las siguientes pruebas:
+
+Prueba de Autocreación: Se eliminó el archivo inventario.txt y se verificó que el sistema lo generara de nuevo sin errores.
+
+Prueba de Integridad: Se añadieron productos (ej. "TECLADO") y se comprobó su registro correcto en el archivo físico.
+
+Prueba de Robustez: Se ingresaron letras en campos numéricos y se validó que el sistema capturara el error mediante ValueError, solicitando la entrada correcta al usuario.
+
+Prueba de Carga: Se cerró y reinició la aplicación, verificando que los productos registrados previamente se listaran correctamente sin necesidad de reingresarlos.
+
+✒️ Autor
+Kevin Alexander Ramos Cabrera
+
